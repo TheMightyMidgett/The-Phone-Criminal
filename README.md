@@ -1,15 +1,15 @@
-# Exclusiveunlock Professional
+# ThePhoneCriminal
 An open source and FREE GSM Code selling store like Dhru Fusion Clone.
 
 ## DEMO Admin Panel Credentials
-http://www.exclusiveunlock.co.uk/admin/
+http://www.ThePhoneCriminal.co.uk/admin/
 
-U: `admin@exclusiveunlock.co.uk`
+U: `admin@ThePhoneCriminal.co.uk`
 
 P: `demo1234`
 
 ## DEMO User Panel Credentials:
-http://www.exclusiveunlock.co.uk/
+http://www.ThePhoneCriminal.co.uk/
 
 U: `demo@demo.com`
 
@@ -33,20 +33,20 @@ P: `demo1234`
 * FREE to commerically use or modify.
 
 ## Installation:
-1. Create database with name `exclusiveunlock`.
+1. Create database with name `ThePhoneCriminal`.
 2. Import database file `DB/dtabase.sql`.
 3. Configure database credentials in file `application/config/database.php`.
 4. Set base_url in file `application/config/config.php`
 
 ## Admin Panel Credentials:
-http://localhost/exclusiveunlock/index.php/Admin
+http://localhost/ThePhoneCriminal/index.php/Admin
 
-U: `admin@exclusiveunlock.co.uk`
+U: `admin@ThePhoneCriminal.co.uk`
 
 P: `demo1234`
 
 ## User Panel Credentials:
-http://localhost/exclusiveunlock/
+http://localhost/ThePhoneCriminal/
 
 U: `demo@demo.com`
 
@@ -66,11 +66,11 @@ If you need installation service or pro-features, Please contact me at shariq2k@
 
 ## Issues
 
-If you come across any issues please [report them here](https://github.com/muhammad-shariq/exclusiveunlock/issues).
+If you come across any issues please [report them here](https://github.com/TheMightyMidgett/The-Phone-Criminal/issues).
 
 ## Contributing
 
-Thank you for considering contributing to the Exclusiveunlock project! Please feel free to make any pull requests, or e-mail me a feature request you would like to see in the future email at shariq2k@yahoo.com.
+Thank you for considering contributing to the ThePhoneCriminal project! Please feel free to make any pull requests, or e-mail me a feature request you would like to see in the future email at shariq2k@yahoo.com.
 
 ## Security Vulnerabilities
 

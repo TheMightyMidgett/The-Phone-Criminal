@@ -10,7 +10,7 @@
 <!--<![endif]--><head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width">
-	<title>Exclusive Unlock:: <?php echo $title; ?></title>
+	<title>ThePhoneCriminal:: <?php echo $title; ?></title>
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
     <!--[if lt IE 9]>
@@ -65,8 +65,8 @@
           <h4 id="myLargeModalLabel" class="modal-title">Contact Us</h4>
         </div>
         <div class="modal-body">
-          <p>Exclusive Unlock Pvt Ltd.</p>
-          <p>Email: info@exclusiveunlock.co.uk</p>
+          <p>ThePhoneCriminal</p>
+          <p>Email: info@ThePhoneCriminal.co.uk</p>
         </div>
       </div><!-- /.modal-content -->
     </div><!-- /.modal-dialog -->
