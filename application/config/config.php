@@ -14,7 +14,7 @@
 | path to your installation.
 |
 */
-$config['base_url']						= 	'http://localhost/exclusiveunlock/';
+$config['base_url']						= 	'http://localhost/ThePhoneCriminal/';
 $config['assets_url']					= 	$config['base_url'].'assets/';
 $config['page_url']						= 	$config['base_url'].'uploads/cms/pages/';
 $config['page_thumb_url']				= 	$config['base_url'].'uploads/cms/pages/thumbs/';
@@ -289,12 +289,12 @@ $config['encryption_key'] = 'wwwibussolutionscom';
 | 'sess_time_to_update'		= how many seconds between CI refreshing Session Information
 |
 */
-$config['sess_cookie_name']		= 'exclusive_session';
+$config['sess_cookie_name']		= 'ThePhoneCriminal_session';
 $config['sess_expiration']		= 7200;
 $config['sess_expire_on_close']	= FALSE;
 $config['sess_encrypt_cookie']	= FALSE;
 $config['sess_use_database']	= FALSE;
-$config['sess_table_name']		= 'exclusive_sessions';
+$config['sess_table_name']		= 'ThePhoneCriminal_sessions';
 $config['sess_match_ip']		= FALSE;
 $config['sess_match_useragent']	= TRUE;
 $config['sess_time_to_update']	= 300;
@@ -339,8 +339,8 @@ $config['global_xss_filtering'] = TRUE;
 | 'csrf_expire' = The number in seconds the token should expire.
 */
 $config['csrf_protection'] = TRUE;
-$config['csrf_token_name'] = 'csrf_exclusive';
-$config['csrf_cookie_name'] = 'csrf_cookie_exclusive';
+$config['csrf_token_name'] = 'csrf_ThePhoneCriminal';
+$config['csrf_cookie_name'] = 'csrf_cookie_ThePhoneCriminal';
 $config['csrf_expire'] = 7200;
 
 /*

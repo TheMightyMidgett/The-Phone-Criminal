@@ -63,7 +63,7 @@ mkdir -p application/cache application/logs uploads
 
 # 5. Configure database and local root auth matching application/config/database.php
 sudo mysql -u root -e "
-CREATE DATABASE IF NOT EXISTS exclusiveunlock CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+CREATE DATABASE IF NOT EXISTS ThePhoneCriminal CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWORD('');
 CREATE USER IF NOT EXISTS 'root'@'127.0.0.1' IDENTIFIED VIA mysql_native_password USING PASSWORD('');
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'127.0.0.1' WITH GRANT OPTION;
@@ -72,13 +72,13 @@ FLUSH PRIVILEGES;
 
 # 6. Import schema only when database is empty (idempotent)
 # FOREIGN_KEY_CHECKS=0 is required because DB/database.sql has orphan rows in gsm_member_fileservices.
-TABLE_COUNT="$(mysql -u root -h localhost -N -s -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'exclusiveunlock';")"
+TABLE_COUNT="$(mysql -u root -h localhost -N -s -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'ThePhoneCriminal';")"
 if [[ "${TABLE_COUNT}" -eq 0 ]]; then
   {
     echo "SET FOREIGN_KEY_CHECKS=0;"
     cat DB/database.sql
     echo "SET FOREIGN_KEY_CHECKS=1;"
-  } | mysql -u root -h localhost exclusiveunlock
+  } | mysql -u root -h localhost ThePhoneCriminal
 fi
 
-echo "Environment ready: $(php7.4 -v | head -n 1), MariaDB tables in exclusiveunlock: $(mysql -u root -h localhost -N -s -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'exclusiveunlock';")"
+echo "Environment ready: $(php7.4 -v | head -n 1), MariaDB tables in ThePhoneCriminal: $(mysql -u root -h localhost -N -s -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'ThePhoneCriminal';")"
