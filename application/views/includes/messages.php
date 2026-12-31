@@ -1,44 +1,19 @@
 <?php if($this->session->flashdata('success')): ?>
-    <div class="alert alert-success fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>SUCCESS! </strong> <?php echo $this->session->flashdata("success"); ?>
+  <div class="tpc-alert tpc-alert-success" role="status">
+    <div class="tpc-alert-body">
+      <svg class="tpc-alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <span><strong>Success:</strong> <?php echo $this->session->flashdata("success"); ?></span>
     </div>
+    <button type="button" class="tpc-alert-close" aria-label="Dismiss message">&times;</button>
+  </div>
 <?php endif; ?>
 <?php if($this->session->flashdata("fail")): ?>
-    <div class="alert alert-danger fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-    <strong>FAILED! </strong> <?php echo $this->session->flashdata("fail"); ?>
-     </div>
+  <div class="tpc-alert tpc-alert-danger" role="alert">
+    <div class="tpc-alert-body">
+      <svg class="tpc-alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+      <span><strong>Error:</strong> <?php echo $this->session->flashdata("fail"); ?></span>
+    </div>
+    <button type="button" class="tpc-alert-close" aria-label="Dismiss message">&times;</button>
+  </div>
 <?php endif; ?>
-<?php echo validation_errors('<div class="alert alert-danger fade in"><button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button><strong>FAILED! </strong>','</div>'); ?>
-<?php /*
-<!--
-<div class="alert alert-danger fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div>
-
-<div class="alert alert-dismissable fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div>
-
-<div class="alert alert-info fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div>
-
-<div class="alert alert-link fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div>
-
-<div class="alert alert-success fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div>
-<div class="alert alert-warning fade in">
-      <button aria-hidden="true" data-dismiss="alert" class="close" type="button">×</button>
-      <strong>Holy guacamole!</strong> Best check yo self, you're not looking too good.
-    </div> !-->
-*/ ?>    
+<?php echo validation_errors('<div class="tpc-alert tpc-alert-danger" role="alert"><div class="tpc-alert-body"><svg class="tpc-alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg><span><strong>Error:</strong> ', '</span></div><button type="button" class="tpc-alert-close" aria-label="Dismiss message">&times;</button></div>'); ?>

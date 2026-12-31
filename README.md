@@ -2,14 +2,14 @@
 An open source and FREE GSM Code selling store like Dhru Fusion Clone.
 
 ## DEMO Admin Panel Credentials
-http://www.ThePhoneCriminal.co.uk/admin/
+http://www.ThePhoneCriminal.com/admin/
 
-U: `admin@ThePhoneCriminal.co.uk`
+U: `admin@ThePhoneCriminal.com`
 
 P: `demo1234`
 
 ## DEMO User Panel Credentials:
-http://www.ThePhoneCriminal.co.uk/
+http://www.ThePhoneCriminal.com/
 
 U: `demo@demo.com`
 
@@ -41,7 +41,7 @@ P: `demo1234`
 ## Admin Panel Credentials:
 http://localhost/ThePhoneCriminal/index.php/Admin
 
-U: `admin@ThePhoneCriminal.co.uk`
+U: `admin@ThePhoneCriminal.com`
 
 P: `demo1234`
 
