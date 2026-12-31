@@ -7,11 +7,16 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <![endif]-->
     
-    <title>ThePhoneCriminal - Admin Panel</title>
+    <title>ThePhoneCriminal - Admin Console</title>
 
-    <?php /*<link rel="icon" type="image/ico" href="<?php echo $this->config->item('assets_url');?>img/favicon.ico"/>**/?>
+    <link rel="icon" type="image/svg+xml" href="<?php echo base_url(); ?>img/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="<?php echo base_url(); ?>img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
     
-    <link href="<?php echo $this->config->item('assets_url');?>css/stylesheets.css" rel="stylesheet" type="text/css" />  
+    <link href="<?php echo $this->config->item('assets_url');?>css/stylesheets.css" rel="stylesheet" type="text/css" />
+    <link href="<?php echo $this->config->item('assets_url');?>css/admin-modern.css" rel="stylesheet" type="text/css" />
     <!--[if lt IE 8]>
         <link href="<?php echo $this->config->item('assets_url');?>css/ie7.css" rel="stylesheet" type="text/css" />
     <![endif]-->            
@@ -91,7 +96,17 @@
     <div class="wrapper"> 
             
         <div class="header">
-            <!--<a class="logo" href="<?php echo site_url(); ?>"><img src="<?php echo $this->config->item('assets_url');?>img/fsd-solutions-logo.png" style="height: 36px;" alt="FSD Solutions -  Admin Panel" title="FSD Solutions -  Admin Panel"/></a>-->
+            <a class="tpc-adm-brand" href="<?php echo site_url('admin'); ?>">
+                <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <rect width="64" height="64" rx="14" fill="#111827" stroke="rgba(245,158,11,0.45)" stroke-width="2"/>
+                    <rect x="18" y="11" width="28" height="42" rx="6" stroke="#F59E0B" stroke-width="3.5"/>
+                    <path d="M26 28V24a6 6 0 0 1 11.2-3" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round"/>
+                    <circle cx="32" cy="34" r="3.2" fill="#F59E0B"/>
+                    <path d="M32 37.2V42.5" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round"/>
+                </svg>
+                <span>ThePhone<span class="accent">Criminal</span></span>
+                <span class="tpc-adm-brand-badge">Admin</span>
+            </a>
             <ul class="header_menu">
                 <li class="list_icon"><a href="#">&nbsp;</a></li>
                 <li class="settings_icon">
@@ -163,7 +178,7 @@
 
             <div class="admin active">
                 <div class="image">
-                    <img src="<?php echo $this->config->item('assets_url');?>img/users/administrator-icon.png" width="50px" class="img-polaroid"/>                
+                    <img src="<?php echo base_url(); ?>img/avatar.jpg" width="42" height="42" alt="Admin avatar"/>                
                 </div>
                 <ul class="control">
                     <li><span class="icon-user"></span> <a href="<?php echo site_url('admin/employee/profile'); ?>">Update Profile</a></li>
@@ -175,7 +190,7 @@
             </div>
 
             <ul class="navigation">            
-                <li class="active">
+                <li <?php echo(($this->uri->segment(2)=='' || $this->uri->segment(2)=='welcome')?'class="active"':''); ?>>
                     <a href="<?php echo site_url("admin"); ?>">
                         <span class="isw-grid"></span><span class="text">Dashboard</span>
                     </a>
